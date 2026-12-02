@@ -1,8 +1,5 @@
-Flattening unmatched subcell GF_NI_BRK5_0 in circuit gf180mcu_ocd_io__brk5 (0)(1 instance)
-Flattening unmatched subcell GF_NI_BRK5_1 in circuit gf180mcu_ocd_io__brk5 (0)(1 instance)
 
-Cell gf180mcu_ocd_io__brk5 (0) disconnected node: VSS
-Cell gf180mcu_ocd_io__brk5 (1) disconnected node: VSS
+Circuit 2 cell gf180mcu_ocd_io__brk5 is a black box; will not flatten Circuit 1
 
 Subcircuit pins:
 Circuit 1: gf180mcu_ocd_io__brk5                              |Circuit 2: gf180mcu_ocd_io__brk5                              
@@ -11,5 +8,9 @@ VSS                                                           |VSS
 -----------------------------------------------------------------------------------------------------------------------------
 Cell pin lists are equivalent.
 Device classes gf180mcu_ocd_io__brk5 and gf180mcu_ocd_io__brk5 are equivalent.
+
+The following subcircuits were treated as black boxes,
+and their contents were not compared:
+  Circuit (0): gf180mcu_ocd_io__brk5
 
 Final result: Verify:  cell ../netlist/schematic/gf180mcu_ocd_io__brk5.spice has no elements and/or nodes.  Not checked.

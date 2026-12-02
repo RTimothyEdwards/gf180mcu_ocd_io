@@ -1,0 +1,10 @@
+** sch_path: /home/tim/gits/open-pdks/sources/gf180mcu_ocd_io/cells/asig_3p3/gf180mcu_ocd_io__asig_3p3.sch
+.subckt gf180mcu_ocd_io__asig_3p3 ASIG3V3 DVDD DVSS VDD VSS
+*.PININFO DVDD:B DVSS:B VDD:B VSS:B ASIG3V3:B
+D1 VSS VDD diode_nd2ps_06v0 area='1u * 40u ' pj='2*1u + 2*40u ' m=4
+D2 VSS ASIG3V3 diode_nd2ps_06v0 area='3u * 50u ' pj='2*3u + 2*50u ' m=4
+D3 ASIG3V3 VDD diode_pd2nw_06v0 area='3u * 50u ' pj='2*3u + 2*50u ' m=4
+XC1 VDD VSS cap_nmos_06v0 c_width=15e-6 c_length=15e-6 m=36
+* noconn DVDD
+* noconn DVSS
+.ends

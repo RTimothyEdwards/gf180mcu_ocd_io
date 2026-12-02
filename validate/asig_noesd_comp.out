@@ -1,0 +1,53 @@
+
+Circuit 1 cell cap_nmos_06v0 and Circuit 2 cell cap_nmos_06v0 are black boxes.
+Warning: Equate pins:  cell cap_nmos_06v0 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell cap_nmos_06v0 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: cap_nmos_06v0                                      |Circuit 2: cap_nmos_06v0                                      
+--------------------------------------------------------------|--------------------------------------------------------------
+1                                                             |1                                                             
+2                                                             |2                                                             
+-----------------------------------------------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cap_nmos_06v0 and cap_nmos_06v0 are equivalent.
+Flattening unmatched subcell x5LM_METAL_RAIL_PAD_60 in circuit gf180mcu_ocd_io__asig_noesd (0)(1 instance)
+Flattening unmatched subcell GF_NI_ASIG_BASE in circuit gf180mcu_ocd_io__asig_noesd (0)(1 instance)
+
+Cell gf180mcu_ocd_io__asig_noesd (0) disconnected node: ASIG
+Cell gf180mcu_ocd_io__asig_noesd (0) disconnected node: VDD
+Cell gf180mcu_ocd_io__asig_noesd (0) disconnected node: VSS
+Cell gf180mcu_ocd_io__asig_noesd (1) disconnected node: ASIG
+Cell gf180mcu_ocd_io__asig_noesd (1) disconnected node: VDD
+Cell gf180mcu_ocd_io__asig_noesd (1) disconnected node: VSS
+Class gf180mcu_ocd_io__asig_noesd (0):  Merged 38 parallel devices.
+Cell gf180mcu_ocd_io__asig_noesd (0) disconnected node: ASIG
+Cell gf180mcu_ocd_io__asig_noesd (0) disconnected node: VDD
+Cell gf180mcu_ocd_io__asig_noesd (0) disconnected node: VSS
+Cell gf180mcu_ocd_io__asig_noesd (1) disconnected node: ASIG
+Cell gf180mcu_ocd_io__asig_noesd (1) disconnected node: VDD
+Cell gf180mcu_ocd_io__asig_noesd (1) disconnected node: VSS
+Subcircuit summary:
+Circuit 1: gf180mcu_ocd_io__asig_noesd                        |Circuit 2: gf180mcu_ocd_io__asig_noesd                        
+--------------------------------------------------------------|--------------------------------------------------------------
+cap_nmos_06v0 (36->1)                                         |cap_nmos_06v0 (36->1)                                         
+diode_nd2ps_06v0 (4->1)                                       |diode_nd2ps_06v0 (4->1)                                       
+Number of devices: 2                                          |Number of devices: 2                                          
+Number of nets: 2                                             |Number of nets: 2                                             
+-----------------------------------------------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: gf180mcu_ocd_io__asig_noesd                        |Circuit 2: gf180mcu_ocd_io__asig_noesd                        
+--------------------------------------------------------------|--------------------------------------------------------------
+DVSS                                                          |DVSS                                                          
+DVDD                                                          |DVDD                                                          
+ASIG                                                          |ASIG                                                          
+VDD                                                           |VDD                                                           
+VSS                                                           |VSS                                                           
+-----------------------------------------------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_ocd_io__asig_noesd and gf180mcu_ocd_io__asig_noesd are equivalent.
+
+Final result: Circuits match uniquely.
+.

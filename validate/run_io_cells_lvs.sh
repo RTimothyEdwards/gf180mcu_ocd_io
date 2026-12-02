@@ -18,6 +18,10 @@ drc off
 crashbackups stop
 set iocells {}
 lappend iocells gf180mcu_ocd_io__asig_5p0
+lappend iocells gf180mcu_ocd_io__asig_5p0_minesd
+lappend iocells gf180mcu_ocd_io__asig_3p3
+lappend iocells gf180mcu_ocd_io__asig_3p3_minesd
+lappend iocells gf180mcu_ocd_io__asig_noesd
 lappend iocells gf180mcu_ocd_io__bi_24t
 lappend iocells gf180mcu_ocd_io__bi_t
 lappend iocells gf180mcu_ocd_io__bi_a
@@ -58,6 +62,10 @@ export curdir=`pwd`
 pushd ../cells/
 
 (cd asig_5p0 ; xschem -n -s -r -x -q --tcl "set top_is_subckt 1" --rcfile xschemrc -o ${curdir}/../netlist/schematic -N gf180mcu_ocd_io__asig_5p0.spice gf180mcu_ocd_io__asig_5p0.sch)
+(cd asig_5p0_minesd ; xschem -n -s -r -x -q --tcl "set top_is_subckt 1" --rcfile xschemrc -o ${curdir}/../netlist/schematic -N gf180mcu_ocd_io__asig_5p0_minesd.spice gf180mcu_ocd_io__asig_5p0_minesd.sch)
+(cd asig_3p3 ; xschem -n -s -r -x -q --tcl "set top_is_subckt 1" --rcfile xschemrc -o ${curdir}/../netlist/schematic -N gf180mcu_ocd_io__asig_3p3.spice gf180mcu_ocd_io__asig_3p3.sch)
+(cd asig_3p3_minesd ; xschem -n -s -r -x -q --tcl "set top_is_subckt 1" --rcfile xschemrc -o ${curdir}/../netlist/schematic -N gf180mcu_ocd_io__asig_3p3_minesd.spice gf180mcu_ocd_io__asig_3p3_minesd.sch)
+(cd asig_noesd ; xschem -n -s -r -x -q --tcl "set top_is_subckt 1" --rcfile xschemrc -o ${curdir}/../netlist/schematic -N gf180mcu_ocd_io__asig_noesd.spice gf180mcu_ocd_io__asig_noesd.sch)
 (cd bi_t ; xschem -n -s -r -x -q --tcl "set top_is_subckt 1" --rcfile xschemrc -o ${curdir}/../netlist/schematic -N gf180mcu_ocd_io__bi_t.spice gf180mcu_ocd_io__bi_t.sch)
 (cd bi_a ; xschem -n -s -r -x -q --tcl "set top_is_subckt 1" --rcfile xschemrc -o ${curdir}/../netlist/schematic -N gf180mcu_ocd_io__bi_a.spice gf180mcu_ocd_io__bi_a.sch)
 (cd bi_24t ; xschem -n -s -r -x -q --tcl "set top_is_subckt 1" --rcfile xschemrc -o ${curdir}/../netlist/schematic -N gf180mcu_ocd_io__bi_24t.spice gf180mcu_ocd_io__bi_24t.sch)
@@ -80,6 +88,10 @@ popd
 echo "Doing LVS. . ."
 export NETGEN_COLUMNS=60
 netgen -batch lvs "../netlist/layout/gf180mcu_ocd_io__asig_5p0.spice gf180mcu_ocd_io__asig_5p0" "../netlist/schematic/gf180mcu_ocd_io__asig_5p0.spice gf180mcu_ocd_io__asig_5p0" $PDK_ROOT/$PDK/libs.tech/netgen/${PDK}_setup.tcl asig_5p0_comp.out
+netgen -batch lvs "../netlist/layout/gf180mcu_ocd_io__asig_3p3.spice gf180mcu_ocd_io__asig_3p3" "../netlist/schematic/gf180mcu_ocd_io__asig_3p3.spice gf180mcu_ocd_io__asig_3p3" $PDK_ROOT/$PDK/libs.tech/netgen/${PDK}_setup.tcl asig_3p3_comp.out
+netgen -batch lvs "../netlist/layout/gf180mcu_ocd_io__asig_5p0_minesd.spice gf180mcu_ocd_io__asig_5p0_minesd" "../netlist/schematic/gf180mcu_ocd_io__asig_5p0_minesd.spice gf180mcu_ocd_io__asig_5p0_minesd" $PDK_ROOT/$PDK/libs.tech/netgen/${PDK}_setup.tcl asig_5p0_minesd_comp.out
+netgen -batch lvs "../netlist/layout/gf180mcu_ocd_io__asig_3p3_minesd.spice gf180mcu_ocd_io__asig_3p3_minesd" "../netlist/schematic/gf180mcu_ocd_io__asig_3p3_minesd.spice gf180mcu_ocd_io__asig_3p3_minesd" $PDK_ROOT/$PDK/libs.tech/netgen/${PDK}_setup.tcl asig_3p3_minesd_comp.out
+netgen -batch lvs "../netlist/layout/gf180mcu_ocd_io__asig_noesd.spice gf180mcu_ocd_io__asig_noesd" "../netlist/schematic/gf180mcu_ocd_io__asig_noesd.spice gf180mcu_ocd_io__asig_noesd" $PDK_ROOT/$PDK/libs.tech/netgen/${PDK}_setup.tcl asig_noesd_comp.out
 netgen -batch lvs "../netlist/layout/gf180mcu_ocd_io__bi_24t.spice gf180mcu_ocd_io__bi_24t" "../netlist/schematic/gf180mcu_ocd_io__bi_24t.spice gf180mcu_ocd_io__bi_24t" $PDK_ROOT/$PDK/libs.tech/netgen/${PDK}_setup.tcl bi_24t_comp.out
 netgen -batch lvs "../netlist/layout/gf180mcu_ocd_io__bi_t.spice gf180mcu_ocd_io__bi_t" "../netlist/schematic/gf180mcu_ocd_io__bi_t.spice gf180mcu_ocd_io__bi_t" $PDK_ROOT/$PDK/libs.tech/netgen/${PDK}_setup.tcl bi_t_comp.out
 netgen -batch lvs "../netlist/layout/gf180mcu_ocd_io__bi_a.spice gf180mcu_ocd_io__bi_a" "../netlist/schematic/gf180mcu_ocd_io__bi_a.spice gf180mcu_ocd_io__bi_a" $PDK_ROOT/$PDK/libs.tech/netgen/${PDK}_setup.tcl bi_a_comp.out
