@@ -192,7 +192,7 @@ flabel metal3 s 14000 49200 15000 50600 0 FreeSans 1600 0 0 0 VSS
 port 4 nsew ground bidirectional
 << properties >>
 string FIXED_BBOX 0 0 15000 70000
-string LEFclass PAD GROUND
+string LEFclass PAD POWER
 string LEFsite GF_IO_Site
 string LEFsymmetry X Y R90
 << end >>
