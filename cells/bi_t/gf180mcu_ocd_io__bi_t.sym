@@ -49,17 +49,17 @@ B 5 -12.5 -72.5 -7.5 -67.5 {name=DVDD dir=inout}
 B 5 -12.5 187.5 -7.5 192.5 {name=DVSS dir=inout}
 B 5 27.5 187.5 32.5 192.5 {name=VSS dir=inout}
 B 5 27.5 -72.5 32.5 -67.5 {name=VDD dir=inout}
-B 5 147.5 -32.5 152.5 -27.5 {name=A dir=input}
+B 5 147.5 -32.5 152.5 -27.5 {name=A dir=in}
 B 5 147.5 127.5 152.5 132.5 {name=IE dir=inout}
-B 5 147.5 107.5 152.5 112.5 {name=CS dir=input}
-B 5 147.5 67.5 152.5 72.5 {name=PU dir=input}
-B 5 147.5 87.5 152.5 92.5 {name=PD dir=input}
-B 5 147.5 27.5 152.5 32.5 {name=PDRV0 dir=input}
-B 5 147.5 47.5 152.5 52.5 {name=PDRV1 dir=input}
-B 5 147.5 7.5 152.5 12.5 {name=SL dir=input}
-B 5 147.5 147.5 152.5 152.5 {name=Y dir=output}
+B 5 147.5 107.5 152.5 112.5 {name=CS dir=in}
+B 5 147.5 67.5 152.5 72.5 {name=PU dir=in}
+B 5 147.5 87.5 152.5 92.5 {name=PD dir=in}
+B 5 147.5 27.5 152.5 32.5 {name=PDRV0 dir=in}
+B 5 147.5 47.5 152.5 52.5 {name=PDRV1 dir=in}
+B 5 147.5 7.5 152.5 12.5 {name=SL dir=in}
+B 5 147.5 147.5 152.5 152.5 {name=Y dir=out}
 B 5 -152.5 57.5 -147.5 62.5 {name=PAD dir=inout}
-B 5 147.5 -12.5 152.5 -7.5 {name=OE dir=input}
+B 5 147.5 -12.5 152.5 -7.5 {name=OE dir=in}
 P 4 5 130 -50 -130 -50 -130 170 130 170 130 -50 {}
 T {@symname} -16 44 0 0 0.3 0.3 {}
 T {@name} 135 -62 0 0 0.2 0.2 {}
