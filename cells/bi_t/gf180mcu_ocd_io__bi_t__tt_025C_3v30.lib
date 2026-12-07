@@ -200,7 +200,7 @@
 			function : "((A))";
 			three_state : "((!OE))";
 			direction : "inout";
-			max_transition : 1.000000;
+			max_transition : 5.000000;
 			max_capacitance : 30.000000;
 			input_signal_level : "DVDD";
 			output_signal_level : "DVDD";
