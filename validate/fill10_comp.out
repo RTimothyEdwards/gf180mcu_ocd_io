@@ -1,19 +1,48 @@
 
-Circuit 2 cell gf180mcu_ocd_io__fill10 is a black box; will not flatten Circuit 1
+Circuit 1 cell cap_nmos_06v0 and Circuit 2 cell cap_nmos_06v0 are black boxes.
+Warning: Equate pins:  cell cap_nmos_06v0 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell cap_nmos_06v0 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: cap_nmos_06v0                                      |Circuit 2: cap_nmos_06v0                                      
+--------------------------------------------------------------|--------------------------------------------------------------
+1                                                             |1                                                             
+2                                                             |2                                                             
+-----------------------------------------------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cap_nmos_06v0 and cap_nmos_06v0 are equivalent.
+Flattening unmatched subcell GF_NI_FILL10_0 in circuit gf180mcu_ocd_io__fill10 (0)(1 instance)
+Flattening unmatched subcell GF_NI_FILL10_1 in circuit gf180mcu_ocd_io__fill10 (0)(1 instance)
+Flattening unmatched subcell POLY_SUB_FILL_1 in circuit gf180mcu_ocd_io__fill10 (0)(16 instances)
+
+Cell gf180mcu_ocd_io__fill10 (0) disconnected node: DVDD
+Cell gf180mcu_ocd_io__fill10 (0) disconnected node: DVSS
+Cell gf180mcu_ocd_io__fill10 (1) disconnected node: DVDD
+Cell gf180mcu_ocd_io__fill10 (1) disconnected node: DVSS
+Class gf180mcu_ocd_io__fill10 (0):  Merged 31 parallel devices.
+Cell gf180mcu_ocd_io__fill10 (0) disconnected node: DVDD
+Cell gf180mcu_ocd_io__fill10 (0) disconnected node: DVSS
+Cell gf180mcu_ocd_io__fill10 (1) disconnected node: DVDD
+Cell gf180mcu_ocd_io__fill10 (1) disconnected node: DVSS
+Subcircuit summary:
+Circuit 1: gf180mcu_ocd_io__fill10                            |Circuit 2: gf180mcu_ocd_io__fill10                            
+--------------------------------------------------------------|--------------------------------------------------------------
+cap_nmos_06v0 (32->1)                                         |cap_nmos_06v0 (32->1)                                         
+Number of devices: 1                                          |Number of devices: 1                                          
+Number of nets: 2                                             |Number of nets: 2                                             
+-----------------------------------------------------------------------------------------------------------------------------
+Netlists match uniquely.
 
 Subcircuit pins:
 Circuit 1: gf180mcu_ocd_io__fill10                            |Circuit 2: gf180mcu_ocd_io__fill10                            
 --------------------------------------------------------------|--------------------------------------------------------------
-DVDD                                                          |DVDD                                                          
-DVSS                                                          |DVSS                                                          
 VDD                                                           |VDD                                                           
 VSS                                                           |VSS                                                           
+DVDD                                                          |DVDD                                                          
+DVSS                                                          |DVSS                                                          
 -----------------------------------------------------------------------------------------------------------------------------
 Cell pin lists are equivalent.
 Device classes gf180mcu_ocd_io__fill10 and gf180mcu_ocd_io__fill10 are equivalent.
 
-The following subcircuits were treated as black boxes,
-and their contents were not compared:
-  Circuit (0): gf180mcu_ocd_io__fill10
-
-Final result: Verify:  cell ../netlist/schematic/gf180mcu_ocd_io__fill10.spice has no elements and/or nodes.  Not checked.
+Final result: Circuits match uniquely.
+.

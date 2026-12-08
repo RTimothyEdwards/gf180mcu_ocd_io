@@ -1,8 +1,7 @@
 ** sch_path: /home/tim/gits/open-pdks/sources/gf180mcu_ocd_io/cells/fill10/gf180mcu_ocd_io__fill10.sch
 .subckt gf180mcu_ocd_io__fill10 DVDD DVSS VDD VSS
 *.PININFO DVDD:B DVSS:B VDD:B VSS:B
-* noconn VDD
-* noconn VSS
 * noconn DVDD
 * noconn DVSS
+XC1 VDD VSS cap_nmos_06v0 c_width=7e-6 c_length=6e-6 m=32
 .ends
